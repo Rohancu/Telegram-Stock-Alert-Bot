@@ -1,0 +1,41 @@
+10:30:13 [INFO] Adding job tentatively -- it will be properly scheduled when the scheduler starts
+10:30:13 [INFO] Adding job tentatively -- it will be properly scheduled when the scheduler starts
+10:30:13 [INFO] Adding job tentatively -- it will be properly scheduled when the scheduler starts
+10:30:13 [INFO] Added job "send_market_open_greeting" to job store "default"
+10:30:13 [INFO] Added job "run_alert_system" to job store "default"
+10:30:13 [INFO] Added job "send_prediction_alert" to job store "default"
+10:30:13 [INFO] Scheduler started
+11:30:00 [INFO] Running job "run_alert_system (trigger: cron[day_of_week='mon-fri', hour='9-15', minute='30'], next run at: 2025-07-29 12:30:00 IST)" (scheduled at 2025-07-29 11:30:00+05:30)
+11:30:46 [INFO] Job "run_alert_system (trigger: cron[day_of_week='mon-fri', hour='9-15', minute='30'], next run at: 2025-07-29 12:30:00 IST)" executed successfully
+12:30:00 [INFO] Running job "run_alert_system (trigger: cron[day_of_week='mon-fri', hour='9-15', minute='30'], next run at: 2025-07-29 13:30:00 IST)" (scheduled at 2025-07-29 12:30:00+05:30)
+12:30:37 [INFO] Job "run_alert_system (trigger: cron[day_of_week='mon-fri', hour='9-15', minute='30'], next run at: 2025-07-29 13:30:00 IST)" executed successfully
+13:30:00 [INFO] Running job "run_alert_system (trigger: cron[day_of_week='mon-fri', hour='9-15', minute='30'], next run at: 2025-07-29 14:30:00 IST)" (scheduled at 2025-07-29 13:30:00+05:30)
+13:30:11 [ERROR] $TCS.NS: possibly delisted; no price data found  (period=15d)
+13:30:11 [ERROR] $INFY.NS: possibly delisted; no price data found  (period=15d)
+13:30:11 [ERROR] $WIPRO.NS: possibly delisted; no price data found  (period=15d)
+13:30:11 [ERROR] $RELIANCE.NS: possibly delisted; no price data found  (period=15d)
+13:30:11 [ERROR] $ONGC.NS: possibly delisted; no price data found  (period=15d)
+13:30:11 [ERROR] $NTPC.NS: possibly delisted; no price data found  (period=15d)
+13:30:11 [ERROR] Failed to get ticker 'RELIANCEPWR.NS' reason: HTTPSConnectionPool(host='query2.finance.yahoo.com', port=443): Max retries exceeded with url: /v8/finance/chart/RELIANCEPWR.NS?range=1d&interval=1d&crumb=Too+Many+Requests%0D%0A (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000022484F8C410>: Failed to resolve 'query2.finance.yahoo.com' ([Errno 11001] getaddrinfo failed)"))
+13:30:11 [ERROR] $RELIANCEPWR.NS: possibly delisted; no price data found  (period=15d)
+13:30:11 [ERROR] $HDFCBANK.NS: possibly delisted; no price data found  (period=15d)
+13:30:11 [ERROR] $ICICIBANK.NS: possibly delisted; no price data found  (period=15d)
+13:30:11 [ERROR] $SBIN.NS: possibly delisted; no price data found  (period=15d)
+13:30:11 [ERROR] $BAJAJHLDNG.NS: possibly delisted; no price data found  (period=15d)
+13:30:11 [ERROR] $TATAMOTORS.NS: possibly delisted; no price data found  (period=15d)
+13:30:11 [ERROR] Failed to get ticker 'OLA.NS' reason: HTTPSConnectionPool(host='query2.finance.yahoo.com', port=443): Max retries exceeded with url: /v8/finance/chart/OLA.NS?range=1d&interval=1d&crumb=Too+Many+Requests%0D%0A (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000022484F8CA50>: Failed to resolve 'query2.finance.yahoo.com' ([Errno 11001] getaddrinfo failed)"))
+13:30:11 [ERROR] $OLA.NS: possibly delisted; no price data found  (period=15d)
+13:30:11 [ERROR] $RVNL.NS: possibly delisted; no price data found  (period=15d)
+13:30:11 [ERROR] $ZOMATO.NS: possibly delisted; no price data found  (period=15d)
+13:30:11 [ERROR] $SUNPHARMA.NS: possibly delisted; no price data found  (period=15d)
+13:30:11 [ERROR] $CIPLA.NS: possibly delisted; no price data found  (period=15d)
+13:30:11 [ERROR] $DMART.NS: possibly delisted; no price data found  (period=15d)
+13:30:11 [ERROR] $^NSEI: possibly delisted; no price data found  (period=15d)
+13:30:11 [ERROR] $^NSEBANK: possibly delisted; no price data found  (period=15d)
+13:30:11 [INFO] Job "run_alert_system (trigger: cron[day_of_week='mon-fri', hour='9-15', minute='30'], next run at: 2025-07-29 14:30:00 IST)" executed successfully
+14:30:00 [INFO] Running job "run_alert_system (trigger: cron[day_of_week='mon-fri', hour='9-15', minute='30'], next run at: 2025-07-29 15:30:00 IST)" (scheduled at 2025-07-29 14:30:00+05:30)
+14:30:40 [INFO] Job "run_alert_system (trigger: cron[day_of_week='mon-fri', hour='9-15', minute='30'], next run at: 2025-07-29 15:30:00 IST)" executed successfully
+15:30:00 [INFO] Running job "run_alert_system (trigger: cron[day_of_week='mon-fri', hour='9-15', minute='30'], next run at: 2025-07-30 09:30:00 IST)" (scheduled at 2025-07-29 15:30:00+05:30)
+15:30:00 [INFO] Job "run_alert_system (trigger: cron[day_of_week='mon-fri', hour='9-15', minute='30'], next run at: 2025-07-30 09:30:00 IST)" executed successfully
+16:00:00 [INFO] Running job "send_prediction_alert (trigger: cron[day_of_week='mon-fri', hour='16', minute='0'], next run at: 2025-07-29 16:00:00 IST)" (scheduled at 2025-07-29 16:00:00+05:30)
+16:00:28 [INFO] Job "send_prediction_alert (trigger: cron[day_of_week='mon-fri', hour='16', minute='0'], next run at: 2025-07-30 16:00:00 IST)" executed successfully

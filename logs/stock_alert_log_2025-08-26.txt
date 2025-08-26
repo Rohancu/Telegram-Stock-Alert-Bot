@@ -1,0 +1,8 @@
+11:30:17 [INFO] Adding job tentatively -- it will be properly scheduled when the scheduler starts
+11:30:17 [INFO] Adding job tentatively -- it will be properly scheduled when the scheduler starts
+11:30:17 [INFO] Adding job tentatively -- it will be properly scheduled when the scheduler starts
+11:30:17 [INFO] Added job "send_market_open_greeting" to job store "default"
+11:30:17 [INFO] Added job "run_alert_system" to job store "default"
+11:30:17 [INFO] Added job "send_prediction_alert" to job store "default"
+11:30:17 [INFO] Scheduler started
+12:30:32 [WARNING] Run time of job "run_alert_system (trigger: cron[day_of_week='mon-fri', hour='9-15', minute='30'], next run at: 2025-08-26 13:30:00 IST)" was missed by 0:00:32.421407

@@ -1,0 +1,14 @@
+10:30:18 [INFO] Adding job tentatively -- it will be properly scheduled when the scheduler starts
+10:30:18 [INFO] Adding job tentatively -- it will be properly scheduled when the scheduler starts
+10:30:18 [INFO] Adding job tentatively -- it will be properly scheduled when the scheduler starts
+10:30:18 [INFO] Added job "send_market_open_greeting" to job store "default"
+10:30:18 [INFO] Added job "run_alert_system" to job store "default"
+10:30:18 [INFO] Added job "send_prediction_alert" to job store "default"
+10:30:18 [INFO] Scheduler started
+11:30:00 [INFO] Running job "run_alert_system (trigger: cron[day_of_week='mon-fri', hour='9-15', minute='30'], next run at: 2025-07-15 12:30:00 IST)" (scheduled at 2025-07-15 11:30:00+05:30)
+11:31:11 [INFO] Job "run_alert_system (trigger: cron[day_of_week='mon-fri', hour='9-15', minute='30'], next run at: 2025-07-15 12:30:00 IST)" executed successfully
+12:30:00 [INFO] Running job "run_alert_system (trigger: cron[day_of_week='mon-fri', hour='9-15', minute='30'], next run at: 2025-07-15 13:30:00 IST)" (scheduled at 2025-07-15 12:30:00+05:30)
+12:31:18 [INFO] Job "run_alert_system (trigger: cron[day_of_week='mon-fri', hour='9-15', minute='30'], next run at: 2025-07-15 13:30:00 IST)" executed successfully
+13:30:00 [INFO] Running job "run_alert_system (trigger: cron[day_of_week='mon-fri', hour='9-15', minute='30'], next run at: 2025-07-15 14:30:00 IST)" (scheduled at 2025-07-15 13:30:00+05:30)
+13:31:19 [INFO] Job "run_alert_system (trigger: cron[day_of_week='mon-fri', hour='9-15', minute='30'], next run at: 2025-07-15 14:30:00 IST)" executed successfully
+14:30:20 [WARNING] Run time of job "run_alert_system (trigger: cron[day_of_week='mon-fri', hour='9-15', minute='30'], next run at: 2025-07-15 15:30:00 IST)" was missed by 0:00:20.301666

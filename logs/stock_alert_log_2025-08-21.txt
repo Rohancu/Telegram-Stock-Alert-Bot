@@ -1,0 +1,34 @@
+12:53:19 [INFO] Adding job tentatively -- it will be properly scheduled when the scheduler starts
+12:53:19 [INFO] Adding job tentatively -- it will be properly scheduled when the scheduler starts
+12:53:19 [INFO] Adding job tentatively -- it will be properly scheduled when the scheduler starts
+12:53:19 [INFO] Added job "send_market_open_greeting" to job store "default"
+12:53:19 [INFO] Added job "run_alert_system" to job store "default"
+12:53:19 [INFO] Added job "send_prediction_alert" to job store "default"
+12:53:19 [INFO] Scheduler started
+13:30:00 [INFO] Running job "run_alert_system (trigger: cron[day_of_week='mon-fri', hour='9-15', minute='30'], next run at: 2025-08-21 14:30:00 IST)" (scheduled at 2025-08-21 13:30:00+05:30)
+13:30:37 [ERROR] $RELIANCEPWR.NS: possibly delisted; no price data found  (period=15d) (Yahoo error = "No data found, symbol may be delisted")
+13:31:00 [ERROR] $OLA.NS: possibly delisted; no price data found  (period=15d) (Yahoo error = "No data found, symbol may be delisted")
+13:31:14 [ERROR] $ZOMATO.NS: possibly delisted; no price data found  (period=15d) (Yahoo error = "No data found, symbol may be delisted")
+13:31:31 [INFO] Job "run_alert_system (trigger: cron[day_of_week='mon-fri', hour='9-15', minute='30'], next run at: 2025-08-21 14:30:00 IST)" executed successfully
+14:30:00 [INFO] Running job "run_alert_system (trigger: cron[day_of_week='mon-fri', hour='9-15', minute='30'], next run at: 2025-08-21 15:30:00 IST)" (scheduled at 2025-08-21 14:30:00+05:30)
+14:30:29 [ERROR] $RELIANCEPWR.NS: possibly delisted; no price data found  (period=15d) (Yahoo error = "No data found, symbol may be delisted")
+14:30:48 [ERROR] $OLA.NS: possibly delisted; no price data found  (period=15d) (Yahoo error = "No data found, symbol may be delisted")
+14:30:53 [ERROR] $ZOMATO.NS: possibly delisted; no price data found  (period=15d) (Yahoo error = "No data found, symbol may be delisted")
+14:31:18 [INFO] Job "run_alert_system (trigger: cron[day_of_week='mon-fri', hour='9-15', minute='30'], next run at: 2025-08-21 15:30:00 IST)" executed successfully
+15:36:58 [WARNING] Run time of job "run_alert_system (trigger: cron[day_of_week='mon-fri', hour='9-15', minute='30'], next run at: 2025-08-22 09:30:00 IST)" was missed by 0:06:58.939945
+16:00:00 [INFO] Running job "send_prediction_alert (trigger: cron[day_of_week='mon-fri', hour='16', minute='0'], next run at: 2025-08-22 16:00:00 IST)" (scheduled at 2025-08-21 16:00:00+05:30)
+16:00:31 [INFO] Job "send_prediction_alert (trigger: cron[day_of_week='mon-fri', hour='16', minute='0'], next run at: 2025-08-22 16:00:00 IST)" executed successfully
+16:42:57 [INFO] Adding job tentatively -- it will be properly scheduled when the scheduler starts
+16:42:57 [INFO] Adding job tentatively -- it will be properly scheduled when the scheduler starts
+16:42:57 [INFO] Adding job tentatively -- it will be properly scheduled when the scheduler starts
+16:42:57 [INFO] Added job "send_market_open_greeting" to job store "default"
+16:42:57 [INFO] Added job "run_alert_system" to job store "default"
+16:42:57 [INFO] Added job "send_prediction_alert" to job store "default"
+16:42:57 [INFO] Scheduler started
+17:30:16 [INFO] Adding job tentatively -- it will be properly scheduled when the scheduler starts
+17:30:16 [INFO] Adding job tentatively -- it will be properly scheduled when the scheduler starts
+17:30:16 [INFO] Adding job tentatively -- it will be properly scheduled when the scheduler starts
+17:30:16 [INFO] Added job "send_market_open_greeting" to job store "default"
+17:30:16 [INFO] Added job "run_alert_system" to job store "default"
+17:30:16 [INFO] Added job "send_prediction_alert" to job store "default"
+17:30:16 [INFO] Scheduler started

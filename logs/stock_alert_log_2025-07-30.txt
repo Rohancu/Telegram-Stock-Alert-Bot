@@ -1,0 +1,27 @@
+10:36:53 [INFO] Adding job tentatively -- it will be properly scheduled when the scheduler starts
+10:36:53 [INFO] Adding job tentatively -- it will be properly scheduled when the scheduler starts
+10:36:53 [INFO] Adding job tentatively -- it will be properly scheduled when the scheduler starts
+10:36:53 [INFO] Added job "send_market_open_greeting" to job store "default"
+10:36:53 [INFO] Added job "run_alert_system" to job store "default"
+10:36:53 [INFO] Added job "send_prediction_alert" to job store "default"
+10:36:53 [INFO] Scheduler started
+11:39:51 [WARNING] Run time of job "run_alert_system (trigger: cron[day_of_week='mon-fri', hour='9-15', minute='30'], next run at: 2025-07-30 11:30:00 IST)" was missed by 0:09:51.636798
+12:30:00 [INFO] Running job "run_alert_system (trigger: cron[day_of_week='mon-fri', hour='9-15', minute='30'], next run at: 2025-07-30 13:30:00 IST)" (scheduled at 2025-07-30 12:30:00+05:30)
+12:30:51 [INFO] Job "run_alert_system (trigger: cron[day_of_week='mon-fri', hour='9-15', minute='30'], next run at: 2025-07-30 13:30:00 IST)" executed successfully
+13:30:00 [INFO] Running job "run_alert_system (trigger: cron[day_of_week='mon-fri', hour='9-15', minute='30'], next run at: 2025-07-30 14:30:00 IST)" (scheduled at 2025-07-30 13:30:00+05:30)
+13:30:52 [INFO] Job "run_alert_system (trigger: cron[day_of_week='mon-fri', hour='9-15', minute='30'], next run at: 2025-07-30 14:30:00 IST)" executed successfully
+14:56:10 [WARNING] Run time of job "run_alert_system (trigger: cron[day_of_week='mon-fri', hour='9-15', minute='30'], next run at: 2025-07-30 15:30:00 IST)" was missed by 0:26:10.331437
+15:30:16 [INFO] Adding job tentatively -- it will be properly scheduled when the scheduler starts
+15:30:16 [INFO] Adding job tentatively -- it will be properly scheduled when the scheduler starts
+15:30:16 [INFO] Adding job tentatively -- it will be properly scheduled when the scheduler starts
+15:30:16 [INFO] Added job "send_market_open_greeting" to job store "default"
+15:30:16 [INFO] Added job "run_alert_system" to job store "default"
+15:30:16 [INFO] Added job "send_prediction_alert" to job store "default"
+15:30:16 [INFO] Scheduler started
+17:30:12 [INFO] Adding job tentatively -- it will be properly scheduled when the scheduler starts
+17:30:12 [INFO] Adding job tentatively -- it will be properly scheduled when the scheduler starts
+17:30:12 [INFO] Adding job tentatively -- it will be properly scheduled when the scheduler starts
+17:30:12 [INFO] Added job "send_market_open_greeting" to job store "default"
+17:30:12 [INFO] Added job "run_alert_system" to job store "default"
+17:30:12 [INFO] Added job "send_prediction_alert" to job store "default"
+17:30:12 [INFO] Scheduler started

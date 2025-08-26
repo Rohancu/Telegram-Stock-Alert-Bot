@@ -1,0 +1,18 @@
+09:59:09 [INFO] Adding job tentatively -- it will be properly scheduled when the scheduler starts
+09:59:09 [INFO] Adding job tentatively -- it will be properly scheduled when the scheduler starts
+09:59:09 [INFO] Adding job tentatively -- it will be properly scheduled when the scheduler starts
+09:59:09 [INFO] Added job "send_market_open_greeting" to job store "default"
+09:59:09 [INFO] Added job "run_alert_system" to job store "default"
+09:59:09 [INFO] Added job "send_prediction_alert" to job store "default"
+09:59:09 [INFO] Scheduler started
+10:30:02 [WARNING] Run time of job "run_alert_system (trigger: cron[day_of_week='mon-fri', hour='9-15', minute='30'], next run at: 2025-06-26 11:30:00 IST)" was missed by 0:00:02.661482
+11:30:00 [INFO] Running job "run_alert_system (trigger: cron[day_of_week='mon-fri', hour='9-15', minute='30'], next run at: 2025-06-26 12:30:00 IST)" (scheduled at 2025-06-26 11:30:00+05:30)
+11:31:05 [ERROR] $RELIANCEPWR.NS: possibly delisted; no price data found  (period=15d) (Yahoo error = "No data found, symbol may be delisted")
+11:31:33 [ERROR] $OLA.NS: possibly delisted; no price data found  (period=15d) (Yahoo error = "No data found, symbol may be delisted")
+11:31:39 [ERROR] $ZOMATO.NS: possibly delisted; no price data found  (period=15d) (Yahoo error = "No data found, symbol may be delisted")
+11:31:56 [INFO] Job "run_alert_system (trigger: cron[day_of_week='mon-fri', hour='9-15', minute='30'], next run at: 2025-06-26 12:30:00 IST)" executed successfully
+12:30:00 [INFO] Running job "run_alert_system (trigger: cron[day_of_week='mon-fri', hour='9-15', minute='30'], next run at: 2025-06-26 13:30:00 IST)" (scheduled at 2025-06-26 12:30:00+05:30)
+12:31:20 [ERROR] $RELIANCEPWR.NS: possibly delisted; no price data found  (period=15d) (Yahoo error = "No data found, symbol may be delisted")
+12:32:09 [ERROR] $OLA.NS: possibly delisted; no price data found  (period=15d) (Yahoo error = "No data found, symbol may be delisted")
+12:32:25 [ERROR] $ZOMATO.NS: possibly delisted; no price data found  (period=15d) (Yahoo error = "No data found, symbol may be delisted")
+12:35:33 [INFO] Job "run_alert_system (trigger: cron[day_of_week='mon-fri', hour='9-15', minute='30'], next run at: 2025-06-26 13:30:00 IST)" executed successfully

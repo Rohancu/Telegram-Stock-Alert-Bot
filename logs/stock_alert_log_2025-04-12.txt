@@ -1,0 +1,21 @@
+10:53:35 [INFO] Adding job tentatively -- it will be properly scheduled when the scheduler starts
+10:53:35 [INFO] Adding job tentatively -- it will be properly scheduled when the scheduler starts
+10:53:35 [INFO] Adding job tentatively -- it will be properly scheduled when the scheduler starts
+10:53:35 [INFO] Added job "run_alert_system" to job store "default"
+10:53:35 [INFO] Added job "send_market_open_greeting" to job store "default"
+10:53:35 [INFO] Added job "send_prediction_alert" to job store "default"
+10:53:35 [INFO] Scheduler started
+13:20:46 [INFO] Adding job tentatively -- it will be properly scheduled when the scheduler starts
+13:20:46 [INFO] Adding job tentatively -- it will be properly scheduled when the scheduler starts
+13:20:46 [INFO] Adding job tentatively -- it will be properly scheduled when the scheduler starts
+13:20:46 [INFO] Added job "run_alert_system" to job store "default"
+13:20:46 [INFO] Added job "send_market_open_greeting" to job store "default"
+13:20:46 [INFO] Added job "send_prediction_alert" to job store "default"
+13:20:46 [INFO] Scheduler started
+17:31:17 [INFO] Adding job tentatively -- it will be properly scheduled when the scheduler starts
+17:31:17 [INFO] Adding job tentatively -- it will be properly scheduled when the scheduler starts
+17:31:17 [INFO] Adding job tentatively -- it will be properly scheduled when the scheduler starts
+17:31:17 [INFO] Added job "run_alert_system" to job store "default"
+17:31:17 [INFO] Added job "send_market_open_greeting" to job store "default"
+17:31:17 [INFO] Added job "send_prediction_alert" to job store "default"
+17:31:17 [INFO] Scheduler started
